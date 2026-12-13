@@ -6,3 +6,5 @@
 
 ## Month 3: Geospatial Python and automation
 - Week 10: GeoPandas. Loaded, checked, joined and mapped my wards layer in code.
+
+- Week 11: CRS and spatial operations. Reprojected to UTM, buffered, joined, and found coverage gaps.
