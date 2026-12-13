@@ -13,3 +13,8 @@
 
 - Week 13: Batch processing. Looped through multiple CSVs and handled errors gracefully.
 
+
+- Week 14: Pipeline. One command builds 6 indicators for Ibadan North.
+
+### Month 3 reflection
+The idea that finally clicked for me this month was understanding Coordinate Reference Systems (CRS). Learning when to use `to_crs` to measure in meters versus keeping data in degrees made all my spatial calculations accurate. What is still a bit fuzzy is raster math and scaling factors, but I understand the basics of NDVI now. My pipeline tells me that there is a massive healthcare access gap in Agbowo and Samonda despite them having the highest populations, which is a critical finding for urban planning.
