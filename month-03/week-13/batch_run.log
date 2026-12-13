@@ -1,0 +1,13 @@
+2026-12-13 06:19:47,184 - INFO - Found 6 files to process.
+2026-12-13 06:19:47,306 - INFO - Created 29 records
+2026-12-13 06:19:47,316 - INFO - Successfully processed akinyele.csv -> data\processed\lga_points\akinyele.gpkg
+2026-12-13 06:19:47,329 - ERROR - FAILED to process egbeda.csv: Missing longitude or latitude columns
+2026-12-13 06:19:47,349 - INFO - Created 28 records
+2026-12-13 06:19:47,363 - INFO - Successfully processed ibadan_north.csv -> data\processed\lga_points\ibadan_north.gpkg
+2026-12-13 06:19:47,392 - INFO - Created 21 records
+2026-12-13 06:19:47,405 - INFO - Successfully processed ibadan_north_east.csv -> data\processed\lga_points\ibadan_north_east.gpkg
+2026-12-13 06:19:47,431 - INFO - Created 17 records
+2026-12-13 06:19:47,441 - INFO - Successfully processed ibadan_south_west.csv -> data\processed\lga_points\ibadan_south_west.gpkg
+2026-12-13 06:19:47,462 - INFO - Created 10 records
+2026-12-13 06:19:47,471 - INFO - Successfully processed ido.csv -> data\processed\lga_points\ido.gpkg
+2026-12-13 06:19:47,471 - INFO - Batch processing complete!

@@ -11,3 +11,5 @@
 
 - Week 12: Rasters. Read a DEM, calculated zonal stats, and made an NDVI map.
 
+- Week 13: Batch processing. Looped through multiple CSVs and handled errors gracefully.
+
